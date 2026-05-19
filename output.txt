@@ -1,0 +1,43 @@
+============================================================
+LSTM Text Generation - Shakespeare
+============================================================
+
+[1] Loading and Preprocessing Data...
+Raw text length: 5359348
+Cleaned text length: 5021981
+Using first 500000 characters for training
+Sample text (first 200 chars): the complete works of william shakespeare by william shakespeare contents the sonnets alls well that ends well the tragedy of antony and cleopatra as you like it the comedy of errors the tragedy of co...
+Vocabulary size: 39
+Number of sequences: 499950
+Training samples: 449955
+Validation samples: 49995
+
+[2] Building LSTM Model...
+Model: "sequential"
++--------------------------------------------------------------------------+
+| Layer (type)                    | Output Shape           |       Param # |
+|---------------------------------+------------------------+---------------|
+| embedding (Embedding)           | ?                      |   0 (unbuilt) |
+|---------------------------------+------------------------+---------------|
+| lstm (LSTM)                     | ?                      |   0 (unbuilt) |
+|---------------------------------+------------------------+---------------|
+| dropout (Dropout)               | ?                      |   0 (unbuilt) |
+|---------------------------------+------------------------+---------------|
+| dense (Dense)                   | ?                      |   0 (unbuilt) |
++--------------------------------------------------------------------------+
+ Total params: 0 (0.00 B)
+ Trainable params: 0 (0.00 B)
+ Non-trainable params: 0 (0.00 B)
+
+[3] Training Model...
+
+[3] Starting Training...
+Epoch 1/10
+
+Epoch 1: val_loss improved from inf to 1.94393, saving model to best_model.keras
+3516/3516 - 125s - 35ms/step - accuracy: 0.3574 - loss: 2.1597 - val_accuracy: 0.4122 - val_loss: 1.9439
+Epoch 2/10
+
+Epoch 2: val_loss improved from 1.94393 to 1.81989, saving model to best_model.keras
+3516/3516 - 122s - 35ms/step - accuracy: 0.4281 - loss: 1.8830 - val_accuracy: 0.4530 - val_loss: 1.8199
+Epoch 3/10
